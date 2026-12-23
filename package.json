@@ -1,0 +1,67 @@
+{
+  "name": "moment-beats",
+  "version": "1.0.0",
+  "description": "Swatch Internet Time (.beats) plugin for Moment.js with custom format token support",
+  "keywords": [
+    "moment",
+    "moment-plugin",
+    "swatch",
+    "beats",
+    "internet-time",
+    "biel-mean-time"
+  ],
+  "homepage": "https://github.com/aaronbean/moment-beats#readme",
+  "bugs": {
+    "url": "https://github.com/aaronbean/moment-beats/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aaronbean/moment-beats.git"
+  },
+  "funding": "https://ko-fi.com/aaronbean",
+  "license": "MIT",
+  "author": "Aaron Bean <aaron.bean@beardon.com> (https://beardon.com)",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md"
+  ],
+  "scripts": {
+    "check": "npm run lint && npm test && npm run test:types",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "prepack": "npm run check",
+    "pack:check": "npm pack --dry-run",
+    "test": "node --test test.js scripts/verify-release.test.js",
+    "test:browser": "node scripts/test-browser.js",
+    "test:package": "node scripts/test-package.js",
+    "test:types": "node node_modules/typescript/bin/tsc --project tsconfig.json && node node_modules/typescript5/bin/tsc --project tsconfig.json"
+  },
+  "devDependencies": {
+    "@babel/eslint-parser": "^8.1.8",
+    "@babel/plugin-syntax-typescript": "^8.1.5",
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^6.1.1",
+    "globals": "^17.15.1",
+    "moment": "^2.30.1",
+    "playwright": "^1.66.1",
+    "semver": "^7.8.6",
+    "typescript": "^7.1.2",
+    "typescript5": "npm:typescript@^5.9.3"
+  },
+  "peerDependencies": {
+    "moment": "^2.29.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
