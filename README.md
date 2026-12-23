@@ -89,14 +89,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for supported development versions.
 
 You can support the project at [Ko-fi](https://ko-fi.com/aaronbean).
 
-## Publishing
-
-Configure npm trusted publishing for this GitHub repository and the `publish.yml` workflow, allowing direct `npm publish`. Publishing a GitHub release with a tag matching `v` plus the package version runs the checks and publishes with provenance; prereleases use the npm `next` tag. The GitHub prerelease flag must match the version's prerelease status. The workflow requires npm's trusted-publisher configuration before it can publish.
-
-On npm, add a GitHub Actions trusted publisher for owner `aaronbean`, repository `moment-beats`, and workflow `publish.yml`, and allow direct `npm publish`. Configure it shortly before publishing: npm expires an unvalidated publisher after two days.
-
-On GitHub, create an active tag ruleset targeting `v*` to restrict creation, updates, and deletion, with bypass access for authorized release maintainers. These repository and npm settings must be configured by an administrator.
-
 ## License
 
 MIT

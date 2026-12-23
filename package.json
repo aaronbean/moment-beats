@@ -1,6 +1,6 @@
 {
   "name": "moment-beats",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Swatch Internet Time (.beats) plugin for Moment.js with custom format token support",
   "keywords": [
     "moment",

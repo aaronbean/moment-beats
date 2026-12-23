@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.0 (2024-06-21)
 
 - Raise the minimum supported Node.js version from 20 to 22.
 - Check TypeScript 5 and 7 and test historical Chromium, Firefox, and WebKit builds.
