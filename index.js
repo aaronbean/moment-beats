@@ -94,7 +94,7 @@
 
         // Preserve Moment's bracketed and backslash-escaped literals.
         const processedFormat = inputString.replace(
-            /(\[[^\]]*\]|\\.)|BBB\.BB|BBB|\bB\b/g,
+            /(\[[^\]]*]|\\.)|BBB\.BB|BBB|\bB\b/g,
             function (match, escapedLiteral) {
                 if (escapedLiteral) {
                     return escapedLiteral;
